@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+# Agent-tool droppings — keep the site repo clean
+.agents/
+.claude/
+.copilot/
+copilot/
+.opencode/
